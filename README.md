@@ -161,6 +161,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 ### Cost Controls
 
+- [CIOQuest LLM Cost Calculator](https://cioquest.com/llm-cost-calculator) - Free browser calculator that estimates monthly LLM API spend from request volume, tokens, cached-input share and retry share, with preset prices from the providers' published list prices. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Claude Code Changelog](https://code.claude.com/docs/en/changelog) - Official Claude Code changelog covering spend controls such as subagent caps, budget limits, and gateway spend limits.
 - [Claude Code Runaway-Loop Guardrails](https://github.com/anthropics/claude-code/releases/tag/v2.1.212) - Claude Code release notes for first-party guardrails against runaway agent loops.
 
