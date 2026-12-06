@@ -252,6 +252,15 @@
     "super_area": "govern"
   },
   {
+    "title": "MartLLM Pricing",
+    "url": "https://martllm.com/docs/pricing",
+    "verified_on": "2026-12-06",
+    "stale_after": "2027-03-06",
+    "category": "budgets-caps",
+    "kind": "company",
+    "super_area": "govern"
+  },
+  {
     "title": "TrueFoundry AI Gateway Budget Limiting",
     "url": "https://www.truefoundry.com/docs/ai-gateway/budgetlimiting",
     "verified_on": "2026-09-29",
