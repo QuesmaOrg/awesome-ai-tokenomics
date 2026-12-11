@@ -162,6 +162,15 @@
     "super_area": "govern"
   },
   {
+    "title": "Manifest",
+    "url": "https://github.com/mnfst/llm-gateway",
+    "verified_on": "2026-12-11",
+    "stale_after": "2027-03-11",
+    "category": "budgets-caps",
+    "kind": "oss",
+    "super_area": "govern"
+  },
+  {
     "title": "Mavvrik",
     "url": "https://www.mavvrik.ai/press-releases/mavvrik-unveils-full-stack-ai-cost-governance/",
     "verified_on": "2026-09-29",
