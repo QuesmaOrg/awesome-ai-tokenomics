@@ -4,6 +4,7 @@
 
 ### Tools
 - [AWS Bedrock Cost Attribution in Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-filtering.html) - Since 2026-10-08, AWS Cost Explorer and Budgets group and filter Amazon Bedrock cost by model, provider, inference type (input, output, prompt cache read), and feature, at no extra charge. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
+- [Claude Linked Billing](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing) - Anthropic documentation for Linked billing, a beta in which an app bills a customer's own Claude organization per request and the customer can set a spend cap for that app. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
 - [CloudZero](https://www.cloudzero.com/blog/ai-cost-optimization-at-scale/) - Commercial cloud and AI cost-intelligence and FinOps platform. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Mavvrik](https://www.mavvrik.ai/press-releases/mavvrik-unveils-full-stack-ai-cost-governance/) - AI and hybrid-infrastructure cost governance and FinOps platform, formerly DigitalEx. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Pay-i](https://docs.ascerta.com/) - SDK-based GenAI cost-observability platform, now Ascerta, that tracks token-level spend per call and rolls it up into cost-center allocation. ![co](https://img.shields.io/badge/co-555?style=flat-square)
@@ -21,14 +22,15 @@
 ## Billing Audit FinOps
 
 ### Tools
-- [AgentMeasure](https://github.com/roy-tong/AgentMeasure) - Open-source (MIT) measurement standard and local checker that audits vendor billing claims against a named-rule settlement spec. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/roy-tong/AgentMeasure?style=flat-square&label=)
 - [Cloud FinOps Skill](https://github.com/OptimNow/cloud-finops-skills) - Markdown reference library for agents, packaged as a Claude skill and an MCP server, covering billing mechanics for AI, cloud, and SaaS spend. ![tool: CC BY-SA 4.0](https://img.shields.io/badge/tool-CC_BY--SA_4.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/OptimNow/cloud-finops-skills?style=flat-square&label=)
 - [FinOps for AI](https://www.finops.org/framework/scope/finops-for-ai/) - FinOps Foundation practitioner framework for governing AI, GPU, and token spend. ![tool](https://img.shields.io/badge/tool-blue?style=flat-square)
 - [Vaudit TokenAudit](https://www.vaudit.com/token-audit) - Vaudit's LLM invoice-reconciliation product, from an independent spend-auditing and recovery platform. ![co](https://img.shields.io/badge/co-555?style=flat-square)
+- [Verovo (formerly AgentMeasure)](https://github.com/roy-tong/Verovo) - Open-source (MIT) toolkit and draft settlement spec that audits AI supplier charges against buyer-side records and traces agent spend back to tasks. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/roy-tong/Verovo?style=flat-square&label=)
 
 ## Budgets Caps
 
 ### Tools
+- [AWS AI Cost Governance](https://aws.amazon.com/aws-cost-management/ai-cost-governance/) - Capability in AWS Billing and Cost Management, launched 2026-12-01, with a free AI cost dashboard and AI budgets for Amazon Bedrock, AWS Quick and Kiro, and spend blocking for Bedrock at the account level. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
 - [AWS Spend Limits](https://docs.aws.amazon.com/accounts/latest/reference/create-spend-limit.html) - AWS project-level spend limits, announced 2026-09-16 for a limited set of customers, pause a project's resources when spend reaches the limit, with optional earlier controls on the top cost drivers. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
 - [Claude Code Review Billing](https://code.claude.com/docs/en/code-review-costs) - Anthropic's Code Review has no flat per-review price, bills tokens through usage credits outside plan limits, defaults new repositories to a review after every push, and offers a monthly spend limit. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
 - [TrueFoundry AI Gateway Budget Limiting](https://www.truefoundry.com/docs/ai-gateway/budgetlimiting) - TrueFoundry documentation on budget limits in its AI gateway for GenAI deployments. ![co](https://img.shields.io/badge/co-555?style=flat-square)
