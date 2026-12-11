@@ -2250,6 +2250,15 @@
     "super_area": "understand"
   },
   {
+    "title": "Free LLM API Hub",
+    "url": "https://github.com/pacocartones/free-llm-api-hub",
+    "verified_on": "2026-12-11",
+    "stale_after": "2027-03-11",
+    "category": "pricing-models",
+    "kind": "dataset",
+    "super_area": "understand"
+  },
+  {
     "title": "Gartner AI Spending Forecast",
     "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026",
     "verified_on": "2026-09-29",
