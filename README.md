@@ -463,6 +463,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 ### Datasets
 
+- [AI API Rate Change Dataset](https://aitokensai.com/data/price-changes/) - Source-linked, dated record of observed gateway rate changes; vendor list prices kept as a separate series, with an archived rate snapshot and CC-BY-4.0 JSON/CSV exports. Plain dataset page, no sign-up CTA. ![data](https://img.shields.io/badge/data-555?style=flat-square)
 - [FreeInference Agentic Trace](https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace) - CC-BY-4.0 request-level trace of 12,002 real agent sessions from 14 harnesses over 16 weeks, with per-request token counts, cache-read tokens, and prefix hashes for cache replay, and no message text. ![data](https://img.shields.io/badge/data-555?style=flat-square)
 
 ### Energy Carbon
