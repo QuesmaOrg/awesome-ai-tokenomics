@@ -1161,6 +1161,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "ClickHouse Loom",
+    "url": "https://github.com/ClickHouse/loom",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
+    "category": "retrieval-memory",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "CliffCompaction",
     "url": "https://github.com/nguyenvuthientrang/cliffcompaction",
     "verified_on": "2026-09-29",
