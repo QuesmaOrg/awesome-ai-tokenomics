@@ -25,6 +25,9 @@
 
 ### Tools
 - [Cisco Acquires Galileo](https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo) - Cisco announcement of its intent to acquire Galileo, an LLM and agent evaluation and observability platform. ![co](https://img.shields.io/badge/co-555?style=flat-square)
+- [CrowdStrike to Acquire Fiddler AI](https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/) - CrowdStrike announcement of its definitive agreement to acquire Fiddler AI, an agent observability platform that tracks token usage and spend across agents. ![co](https://img.shields.io/badge/co-555?style=flat-square)
+- [Elastic to Acquire HoneyHive](https://www.elastic.co/blog/elastic-and-honeyhive) - Elastic announcement of its agreement to acquire HoneyHive, an AI agent observability and evaluation platform. ![co](https://img.shields.io/badge/co-555?style=flat-square)
+- [LogicMonitor Acquires Openlayer](https://www.logicmonitor.com/press/logicmonitor-acquires-openlayer-to-put-trusted-ai-to-work) - LogicMonitor announcement of its completed acquisition of Openlayer, an AI observability and governance platform with token-spend tracking and per-key budget caps. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Tokenomics Foundation](https://www.linuxfoundation.org/press/linux-foundation-launches-the-tokenomics-foundation-to-define-the-economics-and-roi-of-ai-value) - Linux Foundation project building open standards for AI token spend. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 
 ## Market Competitors
@@ -68,6 +71,9 @@
 
 ### Research & Benchmarks
 - [AICostBudget AI API Pricing Dataset](https://aicostbudget.com/en/datasets/ai-api-pricing) - Source-linked AI API pricing records with normalized JSON and CSV exports. ![data](https://img.shields.io/badge/data-555?style=flat-square)
+- [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Open dataset of free-tier and trial-credit limits for LLM and other AI APIs, with entries linked to the provider's own pricing or rate-limit page and dated when last checked, plus JSON exports. ![data](https://img.shields.io/badge/data-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/pacocartones/free-llm-api-hub?style=flat-square&label=)
+- [genai-prices](https://github.com/pydantic/genai-prices) - Open dataset and calculator of LLM API prices, with cache rates, dated price changes, off-peak prices and context-length tiers, published as Python, JavaScript, Go and Rust packages. ![data](https://img.shields.io/badge/data-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/pydantic/genai-prices?style=flat-square&label=)
+- [OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026) - OpenRouter platform report on 3.13 quadrillion tokens that splits an 84% fall in blended price per 1M paid tokens into caching, open-weight migration, traffic mix and new-model effects. ![report](https://img.shields.io/badge/report-555?style=flat-square)
 - [Tokenization Multiplicity and Overcharging](https://arxiv.org/abs/2506.06446) - Paper on how the same output can be billed a different token count depending on tokenization. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)
 
 ### Reading
@@ -83,20 +89,21 @@
 - [Claude Opus 5.5 Overview](https://platform.claude.com/docs/en/models/opus-5-5/overview) - Anthropic documentation for Claude Opus 5.5, including pricing, cache rates, and default effort.
 - [Claude Sonnet 5.5 Overview](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) - Anthropic documentation for Claude Sonnet 5.5, including pricing and effort levels.
 - [Claude Tokenizer Vocabulary](https://tokencontributions.substack.com/p/on-the-biology-of-claudes-tokenizer) - Substack analysis of how a smaller Claude tokenizer vocabulary changed token counts for plain English text.
-- [Cursor Pricing](https://cursor.com/docs/account/pricing/legacy-cursor-plans) - Cursor documentation on token-based metering for legacy plans, split into first-party and third-party pools.
-- [Cursor Subscription Plans](https://cursor.com/docs/models-and-pricing) - Cursor documentation on its subscription plans, the weekly included-usage pool, and how Claude, GPT, and Gemini models are billed at API list price from prepaid credit.
 - [DeepSeek API Pricing](https://api-docs.deepseek.com/quick_start/pricing) - DeepSeek's official pricing page listing per-token rates for its models, including cache hits and peak-window rates.
 - [Devin Agent Compute Units](https://docs.devin.ai/admin/billing/enterprise) - Devin documentation on Enterprise billing in Agent Compute Units.
 - [Devin Desktop Quota](https://docs.devin.ai/desktop/accounts/quota) - Devin documentation on token-based quota for Devin Desktop, formerly Windsurf.
 - [Fable 5 Subscription Changes](https://www.anthropic.com/news/redeploying-fable-5) - Anthropic announcement on how Fable 5 is offered across subscription plans and usage credits.
-- [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Open dataset of free-tier and trial-credit limits for LLM and other AI APIs, with entries linked to the provider's own pricing or rate-limit page and dated when last checked, plus JSON exports. ![data](https://img.shields.io/badge/data-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/pacocartones/free-llm-api-hub?style=flat-square&label=)
-- [Gemini 4 Argon Pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-argon) - Gemini API pricing section for Gemini 4 Argon, listing rates for each service tier, scheduled rate changes, and implicit-only context caching.
-- [Gemini 4 Carbon Pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) - Gemini API pricing section for Gemini 4 Carbon, listing rates for each service tier, the scheduled rate change, and implicit-only context caching.
+- [Gemini 4 Argon Pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-argon) - Gemini API pricing section for Gemini 4 Argon, listing rates for each service tier and implicit-only context caching; Google deprecated the model on 2026-12-01 and routes its API requests to Gemini 4 Carbon from 2026-12-15.
+- [Gemini 4 Carbon Pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon) - Gemini API pricing section for Gemini 4 Carbon, listing rates for each service tier and implicit-only context caching.
+- [Gemini 4 Neon Pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-neon) - Gemini API pricing section for Gemini 4 Neon, listing paid-tier rates for each service tier and implicit-only context caching.
 - [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash) - Google's Gemini API pricing page with per-token rates and dated rate changes for Flash models.
 - [Google AI Subscriptions](https://gemini.google/us/subscriptions/) - Google page listing Google AI subscription tiers and their Gemini and Antigravity rate limits.
 - [GPT-6 Astra API Pricing](https://developers.openai.com/api/docs/models/gpt-6-astra) - OpenAI model page for GPT-6 Astra, with per-token rates and the long-context surcharge.
 - [GPT-6 Sol and Luna API Pricing](https://developers.openai.com/api/docs/models/gpt-6-sol) - OpenAI model page for GPT-6 Sol and GPT-6 Luna, with per-token rates and the long-context surcharge.
 - [GPT-6.1 Sol Pricing](https://developers.openai.com/api/docs/models/gpt-6.1-sol) - OpenAI model page for GPT-6.1 Sol, with per-token input, cached-input, cache-write, and output rates and the long-context surcharge.
+- [GPT-6.2 Astra API Pricing](https://developers.openai.com/api/docs/models/gpt-6.2-astra) - OpenAI model page for GPT-6.2 Astra, with per-token rates, 30-minute and 12-hour cache-write prices, and the 272K long-context rule.
+- [Grok Build (formerly Cursor) Legacy Plans](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) - Grok Build (formerly Cursor) documentation on token-based metering for legacy plans, split into first-party and third-party pools.
+- [Grok Build (formerly Cursor) Subscription Plans](https://docs.grok.com/build/agents-window/models-and-pricing) - Grok Build (formerly Cursor) documentation on The X Subscription plans, the weekly included-usage pool, and how Claude, GPT, and Gemini models are billed at API list price from prepaid credit.
 - [LiteLLM Custom Pricing](https://docs.litellm.ai/docs/proxy/custom_pricing) - LiteLLM documentation on custom pricing, including flex and priority service-tier cost keys.
 - [LLMflation](https://a16z.com/llmflation-llm-inference-cost/) - Andreessen Horowitz analysis of falling LLM inference prices alongside rising total AI spend.
 - [Mistral Large 4 Pricing](https://docs.mistral.ai/models/mistral-large-4) - Mistral model page for Mistral Large 4, listing release status, license, per-token input, cached-input, and output rates, and a link to the open weights.

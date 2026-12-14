@@ -46,7 +46,7 @@
 ## Datasets
 
 ### Research & Benchmarks
-- [FreeInference Agentic Trace](https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace) - CC-BY-4.0 request-level trace of 12,002 real agent sessions from 14 harnesses over 16 weeks, with per-request token counts, cache-read tokens, and prefix hashes for cache replay, and no message text. ![data](https://img.shields.io/badge/data-555?style=flat-square)
+- [FreeInference Agentic Trace](https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace) - CC-BY-4.0 request-level trace of 12,002 agent sessions over 16 weeks (13 agent harnesses plus one SWE-bench replay), with per-request token counts, cache-read tokens, and prefix hashes for cache replay, and no message text. ![data](https://img.shields.io/badge/data-555?style=flat-square)
 
 ## Energy Carbon
 
@@ -65,11 +65,14 @@
 
 ## Harness Overhead
 
+### Tools
+- [Freehand](https://arxiv.org/abs/2612.02442) - Minimal coding-agent harness (one bash tool, model-managed context, a cost meter) and paper comparing it with Codex, Claude Code and Gemini CLI on score, cost per task and runtime across 11 model and benchmark settings. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square)
+
 ### Research & Benchmarks
 - [Claude Code System Prompts](https://github.com/Piebald-AI/claude-code-system-prompts) - Piebald AI extraction of Claude Code's compiled prompt strings and tool descriptions for each release. ![data](https://img.shields.io/badge/data-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Piebald-AI/claude-code-system-prompts?style=flat-square&label=)
 - [Claude Code vs OpenCode Token Overhead](https://systima.ai/blog/claude-code-vs-opencode-token-overhead) - Systima study of harness scaffolding token overhead in Claude Code and OpenCode. ![report](https://img.shields.io/badge/report-555?style=flat-square)
-- [FrontierHarness Eval](https://runta.com/blog/introducing-frontierharness-eval/) - Runta benchmark of coding harnesses on one model through one gateway, comparing pass rates and cost per completed task. ![bench](https://img.shields.io/badge/bench-555?style=flat-square)
-- [HarnessTax](https://arena.ai/blog/coding-agents-harness-tax) - Arena and Berkeley study of seven models across Claude Code, Codex CLI, and Pi on 30 SWE-bench Lite and 30 Terminal-Bench 2.0 tasks: success rates moved within a few points while cost per rollout varied up to 5.07x for the same model (3.49x in native model-harness pairs). ![report](https://img.shields.io/badge/report-555?style=flat-square)
+- [FrontierHarness Eval](https://runta.com/blog/introducing-frontierharness-eval/) - Runta benchmark that runs coding harnesses on the same models through one provider and compares pass rate and cost per completed task; v1.1 (2026-11-17) covers 22 harness configurations on five open models. ![bench](https://img.shields.io/badge/bench-555?style=flat-square)
+- [HarnessTax](https://arxiv.org/abs/2612.05657) - Berkeley and Arena study with an 11,887-run dataset of eight models in Claude Code, Codex, and Pi: across 72 same-model comparisons on SWE-bench Lite and Terminal-Bench 2.0 and 4.0, success-rate gaps were statistically detectable in 2 and cost gaps in 51, with cost ratios up to 5.1x. ![report](https://img.shields.io/badge/report-555?style=flat-square)
 - [HarnessTax Replication and Config Tax](https://github.com/rbartoli/harnesstax-replication) - Independent rerun of the HarnessTax protocol on 30 Terminal-Bench 2.0 tasks (540 trials, one row per trial published) that compares Codex CLI and Pi on the same model and measures what a personal CLAUDE.md, skills and rules setup adds to cost per task. ![report](https://img.shields.io/badge/report-555?style=flat-square)
 - [System Prompts and Models of AI Tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) - Collection of extracted agent system prompts and tool-schema JSON files across many vendors, published as raw text. ![data](https://img.shields.io/badge/data-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/x1xhlol/system-prompts-and-models-of-ai-tools?style=flat-square&label=)
 - [System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks) - CC0 corpus of extracted system prompts for AI harnesses and models, with dated Anthropic prompt series. ![data](https://img.shields.io/badge/data-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/asgeirtj/system_prompts_leaks?style=flat-square&label=)
@@ -87,7 +90,7 @@
 - [tokview](https://github.com/chopratejas/tokview) - Local, zero-config proxy that shows a coding agent's token spend by session, model, and tool call. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/chopratejas/tokview?style=flat-square&label=)
 
 ### Research & Benchmarks
-- [How Do AI Agents Spend Your Money?](https://arxiv.org/abs/2604.22750) - Stanford study of token spend in agentic coding across frontier models on SWE-bench Verified tasks. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)
+- [How Do AI Agents Spend Your Money?](https://arxiv.org/abs/2604.22750) - Study of token consumption in AI agents across 12 models, two coding-agent harnesses and four environments, with pre-execution prediction of a run's token use for budget alerts. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)
 
 ## Transcript Analysis
 
