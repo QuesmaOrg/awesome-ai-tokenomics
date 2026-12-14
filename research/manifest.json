@@ -738,6 +738,15 @@
     "super_area": "measure"
   },
   {
+    "title": "SOMA AI Emission Factors (SAEF)",
+    "url": "https://doi.org/10.5281/zenodo.20443585",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
+    "category": "energy-carbon",
+    "kind": "dataset",
+    "super_area": "measure"
+  },
+  {
     "title": "When Instruction Files Go Stale",
     "url": "https://arxiv.org/abs/2611.09802",
     "verified_on": "2026-11-13",
