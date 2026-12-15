@@ -2,8 +2,8 @@
   {
     "title": "ActPlane",
     "url": "https://github.com/eunomia-bpf/ActPlane",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "policy-enforcement",
     "kind": "oss",
     "super_area": "govern"
@@ -11,8 +11,8 @@
   {
     "title": "AEGIS",
     "url": "https://github.com/Justin0504/Aegis",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "policy-enforcement",
     "kind": "oss",
     "super_area": "govern"
@@ -74,8 +74,8 @@
   {
     "title": "ChatGPT Enterprise Spend Controls",
     "url": "https://openai.com/index/chatgpt-enterprise-spend-controls/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "spend-management",
     "kind": "tool",
     "super_area": "govern"
@@ -119,8 +119,8 @@
   {
     "title": "Cloud FinOps Skill",
     "url": "https://github.com/OptimNow/cloud-finops-skills",
-    "verified_on": "2026-09-21",
-    "stale_after": "2026-12-20",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "billing-audit-finops",
     "kind": "oss",
     "super_area": "govern"
@@ -137,8 +137,8 @@
   {
     "title": "CloudZero",
     "url": "https://www.cloudzero.com/blog/ai-cost-optimization-at-scale/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "allocation-chargeback",
     "kind": "company",
     "super_area": "govern"
@@ -146,8 +146,8 @@
   {
     "title": "Denial-of-Wallet Attacks",
     "url": "https://arxiv.org/abs/2601.10955",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "anomaly-detection",
     "kind": "paper",
     "super_area": "govern"
@@ -155,8 +155,8 @@
   {
     "title": "FinOps for AI",
     "url": "https://www.finops.org/framework/scope/finops-for-ai/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "billing-audit-finops",
     "kind": "framework",
     "super_area": "govern"
@@ -164,8 +164,8 @@
   {
     "title": "Governance Decay",
     "url": "https://arxiv.org/abs/2606.22528",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "anomaly-detection",
     "kind": "paper",
     "super_area": "govern"
@@ -209,8 +209,8 @@
   {
     "title": "Mavvrik",
     "url": "https://www.mavvrik.ai/press-releases/mavvrik-unveils-full-stack-ai-cost-governance/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "allocation-chargeback",
     "kind": "company",
     "super_area": "govern"
@@ -218,8 +218,8 @@
   {
     "title": "MCPGuard-Dynamic",
     "url": "https://github.com/facebook/mcpguard-dynamic",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "policy-enforcement",
     "kind": "oss",
     "super_area": "govern"
@@ -254,8 +254,8 @@
   {
     "title": "Pay-i",
     "url": "https://docs.ascerta.com/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "allocation-chargeback",
     "kind": "company",
     "super_area": "govern"
@@ -281,8 +281,8 @@
   {
     "title": "Revenium",
     "url": "https://www.revenium.ai/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "spend-management",
     "kind": "company",
     "super_area": "govern"
@@ -307,9 +307,9 @@
   },
   {
     "title": "TrueFoundry AI Gateway Budget Limiting",
-    "url": "https://www.truefoundry.com/docs/ai-gateway/budgetlimiting",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "url": "https://www.truefoundry.com/docs/ai-gateway/budget-limiting",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "budgets-caps",
     "kind": "company",
     "super_area": "govern"
@@ -326,8 +326,8 @@
   {
     "title": "Vaudit TokenAudit",
     "url": "https://www.vaudit.com/token-audit",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "billing-audit-finops",
     "kind": "company",
     "super_area": "govern"
@@ -335,8 +335,8 @@
   {
     "title": "Vercel AI Gateway Budgets",
     "url": "https://vercel.com/changelog/budgets-for-api-keys-on-ai-gateway",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "spend-management",
     "kind": "tool",
     "super_area": "govern"
@@ -389,8 +389,8 @@
   {
     "title": "claude-carbon",
     "url": "https://github.com/gwittebolle/claude-carbon",
-    "verified_on": "2026-09-25",
-    "stale_after": "2026-12-24",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "energy-carbon",
     "kind": "oss",
     "super_area": "measure"
@@ -416,8 +416,8 @@
   {
     "title": "Claw-SWE-Bench",
     "url": "https://github.com/TokenRhythm/claw-swe-bench",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "benchmark",
     "super_area": "measure"
@@ -425,8 +425,8 @@
   {
     "title": "CodeCarbon",
     "url": "https://github.com/mlco2/codecarbon",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "energy-carbon",
     "kind": "oss",
     "super_area": "measure"
@@ -434,8 +434,8 @@
   {
     "title": "Coding Benchmarks Are Misaligned with Agentic SE",
     "url": "https://arxiv.org/abs/2606.17799",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "paper",
     "super_area": "measure"
@@ -452,8 +452,8 @@
   {
     "title": "AgentsView and caut",
     "url": "https://github.com/kenn-io/agentsview",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "metering",
     "kind": "oss",
     "super_area": "measure"
@@ -470,8 +470,8 @@
   {
     "title": "Deterministic Anchoring",
     "url": "https://arxiv.org/abs/2606.26979",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "paper",
     "super_area": "measure"
@@ -479,8 +479,8 @@
   {
     "title": "Failure-Aware Observability for Multi-Agent LLM Systems",
     "url": "https://arxiv.org/abs/2606.01365",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "transcript-analysis",
     "kind": "paper",
     "super_area": "measure"
@@ -488,8 +488,8 @@
   {
     "title": "EcoLogits",
     "url": "https://github.com/mlco2/ecologits",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "energy-carbon",
     "kind": "oss",
     "super_area": "measure"
@@ -497,8 +497,8 @@
   {
     "title": "Epoch AI Energy per Query",
     "url": "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "energy-carbon",
     "kind": "article",
     "super_area": "measure"
@@ -506,8 +506,8 @@
   {
     "title": "Faros AI Token Intelligence",
     "url": "https://www.faros.ai/blog/token-intelligence-for-ai-engineering",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "transcript-analysis",
     "kind": "company",
     "super_area": "measure"
@@ -569,8 +569,8 @@
   {
     "title": "Google AI Inference Environmental Impact",
     "url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "energy-carbon",
     "kind": "report",
     "super_area": "measure"
@@ -578,8 +578,8 @@
   {
     "title": "Harness-Bench",
     "url": "https://arxiv.org/abs/2605.27922",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "paper",
     "super_area": "measure"
@@ -632,8 +632,8 @@
   {
     "title": "LMCache",
     "url": "https://github.com/LMCache/LMCache",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "cache-accounting",
     "kind": "oss",
     "super_area": "measure"
@@ -659,8 +659,8 @@
   {
     "title": "ML.ENERGY Leaderboard",
     "url": "https://ml.energy/blog/measurement/energy/diagnosing-inference-energy-consumption-with-the-mlenergy-leaderboard-v30/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "energy-carbon",
     "kind": "benchmark",
     "super_area": "measure"
@@ -704,8 +704,8 @@
   {
     "title": "Prompt Compression in the Wild",
     "url": "https://arxiv.org/abs/2604.02985",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "paper",
     "super_area": "measure"
@@ -713,8 +713,8 @@
   {
     "title": "promptfoo",
     "url": "https://github.com/promptfoo/promptfoo",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "oss",
     "super_area": "measure"
@@ -722,8 +722,8 @@
   {
     "title": "RedundancyBench",
     "url": "https://arxiv.org/abs/2605.29893",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "paper",
     "super_area": "measure"
@@ -767,8 +767,8 @@
   {
     "title": "SWE-Effi",
     "url": "https://arxiv.org/abs/2509.09853",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "paper",
     "super_area": "measure"
@@ -794,8 +794,8 @@
   {
     "title": "TensorZero Token-Count Divergence",
     "url": "https://www.tensorzero.com/blog/stop-comparing-price-per-million-tokens-the-hidden-llm-api-costs/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "cost-anatomy",
     "kind": "article",
     "super_area": "measure"
@@ -803,8 +803,8 @@
   {
     "title": "Terminal-Bench",
     "url": "https://www.tbench.ai/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "benchmarks-evals",
     "kind": "benchmark",
     "super_area": "measure"
@@ -848,8 +848,8 @@
   {
     "title": "Claude Vision Token Pricing",
     "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "cost-anatomy",
     "kind": "article",
     "super_area": "measure"
@@ -857,8 +857,8 @@
   {
     "title": "AgentSight",
     "url": "https://github.com/eunomia-bpf/agentsight",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "ebpf-kernel-capture",
     "kind": "oss",
     "super_area": "monitor"
@@ -866,8 +866,8 @@
   {
     "title": "antiburn",
     "url": "https://github.com/antiburn/antiburn",
-    "verified_on": "2026-09-25",
-    "stale_after": "2026-12-24",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "dashboards",
     "kind": "oss",
     "super_area": "monitor"
@@ -875,8 +875,8 @@
   {
     "title": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "tracing",
     "kind": "oss",
     "super_area": "monitor"
@@ -964,9 +964,9 @@
   },
   {
     "title": "Datadog LLM Observability Cost",
-    "url": "https://docs.datadoghq.com/llm_observability/monitoring/cost/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "url": "https://docs.datadoghq.com/llm_observability/investigate/cost/",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "dashboards",
     "kind": "company",
     "super_area": "monitor"
@@ -982,9 +982,9 @@
   },
   {
     "title": "Grafana Cloud GenAI Observability",
-    "url": "https://grafana.com/docs/grafana-cloud/monitor-applications/ai-observability/genai/observability/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/genai/observability/",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "dashboards",
     "kind": "company",
     "super_area": "monitor"
@@ -1010,8 +1010,8 @@
   {
     "title": "LangSmith Cost Tracking",
     "url": "https://docs.langchain.com/langsmith/cost-tracking",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "tracing",
     "kind": "company",
     "super_area": "monitor"
@@ -1028,8 +1028,8 @@
   {
     "title": "OpenAI Prompt Cache Diagnostics",
     "url": "https://developers.openai.com/api/docs/guides/prompt-caching/diagnostics",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "observability-platforms",
     "kind": "tool",
     "super_area": "monitor"
@@ -1037,8 +1037,8 @@
   {
     "title": "OpenLIT",
     "url": "https://github.com/openlit/openlit",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "dashboards",
     "kind": "oss",
     "super_area": "monitor"
@@ -1046,8 +1046,8 @@
   {
     "title": "OpenLLMetry",
     "url": "https://github.com/traceloop/openllmetry",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "otel-for-llms",
     "kind": "oss",
     "super_area": "monitor"
@@ -1091,8 +1091,8 @@
   {
     "title": "OpenTelemetry eBPF Instrumentation",
     "url": "https://opentelemetry.io/docs/zero-code/obi/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "ebpf-kernel-capture",
     "kind": "oss",
     "super_area": "monitor"
@@ -1109,8 +1109,8 @@
   {
     "title": "Distilling Agent Behavior",
     "url": "https://arxiv.org/abs/2505.17612",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "technique",
     "super_area": "optimize"
@@ -1118,8 +1118,8 @@
   {
     "title": "AgentDiet",
     "url": "https://arxiv.org/abs/2509.23586",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "paper",
     "super_area": "optimize"
@@ -1127,8 +1127,8 @@
   {
     "title": "Anthropic Context Management",
     "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "technique",
     "super_area": "optimize"
@@ -1163,8 +1163,8 @@
   {
     "title": "Bifrost",
     "url": "https://github.com/maximhq/bifrost",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "oss",
     "super_area": "optimize"
@@ -1190,8 +1190,8 @@
   {
     "title": "Claude Code via LiteLLM",
     "url": "https://docs.litellm.ai/docs/tutorials/claude_non_anthropic_models",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "technique",
     "super_area": "optimize"
@@ -1208,8 +1208,8 @@
   {
     "title": "Claude Code v2.1.199",
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.199",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "retry-and-reliability",
     "kind": "article",
     "super_area": "optimize"
@@ -1244,8 +1244,8 @@
   {
     "title": "CliffCompaction",
     "url": "https://github.com/nguyenvuthientrang/cliffcompaction",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "oss",
     "super_area": "optimize"
@@ -1262,8 +1262,8 @@
   {
     "title": "Code Execution with MCP",
     "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "tool-protocol-overhead",
     "kind": "article",
     "super_area": "optimize"
@@ -1280,8 +1280,8 @@
   {
     "title": "Cognee",
     "url": "https://github.com/topoteretes/cognee",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "retrieval-memory",
     "kind": "oss",
     "super_area": "optimize"
@@ -1289,8 +1289,8 @@
   {
     "title": "Context Mode",
     "url": "https://github.com/mksglu/context-mode",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "oss",
     "super_area": "optimize"
@@ -1298,8 +1298,8 @@
   {
     "title": "Context Rot",
     "url": "https://www.trychroma.com/research/context-rot",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "report",
     "super_area": "optimize"
@@ -1307,8 +1307,8 @@
   {
     "title": "ContextBudget",
     "url": "https://arxiv.org/abs/2604.01664",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "paper",
     "super_area": "optimize"
@@ -1325,8 +1325,8 @@
   {
     "title": "GitHub Copilot Auto Model Selection",
     "url": "https://docs.github.com/en/copilot/concepts/models/auto-model-selection",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "company",
     "super_area": "optimize"
@@ -1433,8 +1433,8 @@
   {
     "title": "CrewAI Hierarchical Process",
     "url": "https://docs.crewai.com/en/learn/hierarchical-process",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "multi-agent-overhead",
     "kind": "technique",
     "super_area": "optimize"
@@ -1451,8 +1451,8 @@
   {
     "title": "Claude Code Runaway-Loop Guardrails",
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.212",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "cost-controls",
     "kind": "article",
     "super_area": "optimize"
@@ -1469,8 +1469,8 @@
   {
     "title": "Karpathy's LLM Wiki",
     "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "technique",
     "super_area": "optimize"
@@ -1523,8 +1523,8 @@
   {
     "title": "llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "cheap-local-models",
     "kind": "oss",
     "super_area": "optimize"
@@ -1541,8 +1541,8 @@
   {
     "title": "LLMLingua",
     "url": "https://github.com/microsoft/LLMLingua",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "oss",
     "super_area": "optimize"
@@ -1559,8 +1559,8 @@
   {
     "title": "LOOP Skill Engine",
     "url": "https://arxiv.org/abs/2605.14237",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "prompt-agent-loop",
     "kind": "paper",
     "super_area": "optimize"
@@ -1577,8 +1577,8 @@
   {
     "title": "MCP Tool Descriptions Are Smelly!",
     "url": "https://arxiv.org/abs/2602.14878",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "tool-protocol-overhead",
     "kind": "paper",
     "super_area": "optimize"
@@ -1586,8 +1586,8 @@
   {
     "title": "Mem0",
     "url": "https://github.com/mem0ai/mem0",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "retrieval-memory",
     "kind": "oss",
     "super_area": "optimize"
@@ -1595,8 +1595,8 @@
   {
     "title": "Minification of State-in-Context Agents",
     "url": "https://arxiv.org/abs/2606.01326",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "paper",
     "super_area": "optimize"
@@ -1604,8 +1604,8 @@
   {
     "title": "MTRouter",
     "url": "https://arxiv.org/abs/2604.23530",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "paper",
     "super_area": "optimize"
@@ -1631,8 +1631,8 @@
   {
     "title": "Ollama",
     "url": "https://github.com/ollama/ollama",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "cheap-local-models",
     "kind": "oss",
     "super_area": "optimize"
@@ -1685,8 +1685,8 @@
   {
     "title": "OrcaRouter",
     "url": "https://arxiv.org/abs/2605.30736",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "paper",
     "super_area": "optimize"
@@ -1757,8 +1757,8 @@
   {
     "title": "Repomix",
     "url": "https://github.com/yamadashy/repomix",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "oss",
     "super_area": "optimize"
@@ -1766,8 +1766,8 @@
   {
     "title": "RLM-Cascade",
     "url": "https://arxiv.org/abs/2606.22840",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "serving-inference",
     "kind": "paper",
     "super_area": "optimize"
@@ -1784,8 +1784,8 @@
   {
     "title": "ruflo",
     "url": "https://github.com/ruvnet/ruflo",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "oss",
     "super_area": "optimize"
@@ -1793,8 +1793,8 @@
   {
     "title": "RULER",
     "url": "https://github.com/NVIDIA/RULER",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "benchmark",
     "super_area": "optimize"
@@ -1802,8 +1802,8 @@
   {
     "title": "Self-Compacting Language Model Agents",
     "url": "https://arxiv.org/abs/2606.23525",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "paper",
     "super_area": "optimize"
@@ -1811,8 +1811,8 @@
   {
     "title": "Serena",
     "url": "https://github.com/oraios/serena",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "oss",
     "super_area": "optimize"
@@ -1820,8 +1820,8 @@
   {
     "title": "SGLang",
     "url": "https://github.com/sgl-project/sglang",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "serving-inference",
     "kind": "oss",
     "super_area": "optimize"
@@ -1838,8 +1838,8 @@
   {
     "title": "snip",
     "url": "https://github.com/edouard-claude/snip",
-    "verified_on": "2026-09-25",
-    "stale_after": "2026-12-24",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "context-engineering",
     "kind": "oss",
     "super_area": "optimize"
@@ -1865,8 +1865,8 @@
   {
     "title": "Stop When Reasoning Converges",
     "url": "https://arxiv.org/abs/2605.17672",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "test-time-compute",
     "kind": "paper",
     "super_area": "optimize"
@@ -1883,8 +1883,8 @@
   {
     "title": "SupervisorAgent",
     "url": "https://arxiv.org/abs/2510.26585",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "multi-agent-overhead",
     "kind": "paper",
     "super_area": "optimize"
@@ -1910,8 +1910,8 @@
   {
     "title": "token-ninja",
     "url": "https://github.com/oanhduong/token-ninja",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "prompt-agent-loop",
     "kind": "oss",
     "super_area": "optimize"
@@ -1919,8 +1919,8 @@
   {
     "title": "Tool Attention Is All You Need",
     "url": "https://arxiv.org/abs/2604.21816",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "tool-protocol-overhead",
     "kind": "paper",
     "super_area": "optimize"
@@ -1928,8 +1928,8 @@
   {
     "title": "TOON",
     "url": "https://github.com/toon-format/toon",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "prompt-technique",
     "kind": "oss",
     "super_area": "optimize"
@@ -1946,8 +1946,8 @@
   {
     "title": "TypeSafe Jev",
     "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "model",
     "super_area": "optimize"
@@ -1973,8 +1973,8 @@
   {
     "title": "vLLM Semantic Router",
     "url": "https://github.com/vllm-project/semantic-router",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "routing-model-selection",
     "kind": "oss",
     "super_area": "optimize"
@@ -1982,8 +1982,8 @@
   {
     "title": "vLLM",
     "url": "https://github.com/vllm-project/vllm",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "serving-inference",
     "kind": "oss",
     "super_area": "optimize"
@@ -2000,8 +2000,8 @@
   {
     "title": "When More Reasoning Hurts",
     "url": "https://arxiv.org/abs/2604.10739",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "test-time-compute",
     "kind": "paper",
     "super_area": "optimize"
@@ -2054,8 +2054,8 @@
   {
     "title": "Amp",
     "url": "https://ampcode.com/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "market-competitors",
     "kind": "tool",
     "super_area": "understand"
@@ -2063,8 +2063,8 @@
   {
     "title": "Artificial Analysis Coding Agent Index",
     "url": "https://artificialanalysis.ai/agents/coding-agents",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "model-economics",
     "kind": "benchmark",
     "super_area": "understand"
@@ -2072,8 +2072,8 @@
   {
     "title": "Artificial Analysis Intelligence Index",
     "url": "https://artificialanalysis.ai/leaderboards/models",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "model-economics",
     "kind": "benchmark",
     "super_area": "understand"
@@ -2135,8 +2135,8 @@
   {
     "title": "Cisco Acquires Galileo",
     "url": "https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "consolidation",
     "kind": "company",
     "super_area": "understand"
@@ -2144,8 +2144,8 @@
   {
     "title": "The $47k Claude Code Bill",
     "url": "https://yusufhansacak.medium.com/the-47-000-agent-bill-what-the-viral-token-stories-get-wrong-7ee1cdd81e65",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "buyer-incentives",
     "kind": "article",
     "super_area": "understand"
@@ -2180,8 +2180,8 @@
   {
     "title": "Claude Opus 5.5 Overview",
     "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
-    "verified_on": "2026-12-11",
-    "stale_after": "2026-12-29",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-01-01",
     "category": "pricing-models",
     "kind": "model",
     "super_area": "understand"
@@ -2234,8 +2234,8 @@
   {
     "title": "Cloud Capital Gross Margin in the Age of AI",
     "url": "https://www.cloudcapital.co/learn/gross-margin-in-the-age-of-ai",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "unit-economics",
     "kind": "article",
     "super_area": "understand"
@@ -2261,8 +2261,8 @@
   {
     "title": "Cost-of-Pass",
     "url": "https://arxiv.org/abs/2504.13359",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "unit-economics",
     "kind": "paper",
     "super_area": "understand"
@@ -2315,8 +2315,8 @@
   {
     "title": "DORA AI Insights",
     "url": "https://dora.dev/insights/balancing-ai-tensions/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "unit-economics",
     "kind": "report",
     "super_area": "understand"
@@ -2342,8 +2342,8 @@
   {
     "title": "Fable 5 Subscription Changes",
     "url": "https://www.anthropic.com/news/redeploying-fable-5",
-    "verified_on": "2026-12-11",
-    "stale_after": "2026-12-15",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-01-13",
     "category": "pricing-models",
     "kind": "article",
     "super_area": "understand"
@@ -2351,8 +2351,8 @@
   {
     "title": "Factory",
     "url": "https://factory.com/pricing",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "market-competitors",
     "kind": "company",
     "super_area": "understand"
@@ -2360,8 +2360,8 @@
   {
     "title": "Faros AI Engineering Report",
     "url": "https://pages.faros.ai/hubfs/AI_Engineering_Report_2026_The_Acceleration_Whiplash_Faros.pdf",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "unit-economics",
     "kind": "report",
     "super_area": "understand"
@@ -2369,8 +2369,8 @@
   {
     "title": "State of FinOps",
     "url": "https://data.finops.org/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "buyer-incentives",
     "kind": "report",
     "super_area": "understand"
@@ -2387,8 +2387,8 @@
   {
     "title": "Gartner AI Spending Forecast",
     "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "market-sizing",
     "kind": "report",
     "super_area": "understand"
@@ -2405,8 +2405,8 @@
   {
     "title": "Gemini 4 Argon Pricing",
     "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-argon",
-    "verified_on": "2026-12-11",
-    "stale_after": "2026-12-30",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-01-02",
     "category": "pricing-models",
     "kind": "model",
     "super_area": "understand"
@@ -2414,8 +2414,8 @@
   {
     "title": "Gemini 4 Carbon Pricing",
     "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon",
-    "verified_on": "2026-12-11",
-    "stale_after": "2026-12-30",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-01-02",
     "category": "pricing-models",
     "kind": "model",
     "super_area": "understand"
@@ -2441,8 +2441,8 @@
   {
     "title": "Gemini API Pricing",
     "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash",
-    "verified_on": "2026-12-11",
-    "stale_after": "2026-12-30",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-01-02",
     "category": "pricing-models",
     "kind": "article",
     "super_area": "understand"
@@ -2459,8 +2459,8 @@
   {
     "title": "getDX AI Coding Assistant Pricing",
     "url": "https://getdx.com/blog/ai-coding-assistant-pricing/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "unit-economics",
     "kind": "article",
     "super_area": "understand"
@@ -2477,8 +2477,8 @@
   {
     "title": "OpenAI API Pricing",
     "url": "https://developers.openai.com/api/docs/pricing",
-    "verified_on": "2026-12-11",
-    "stale_after": "2026-12-29",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-01-01",
     "category": "pricing-models",
     "kind": "article",
     "super_area": "understand"
@@ -2540,8 +2540,8 @@
   {
     "title": "Lanai",
     "url": "https://www.prnewswire.com/news-releases/lanai-launches-ai--work-operating-system-to-help-enterprises-close-the-ai-accountability-gap-302743892.html",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "buyer-incentives",
     "kind": "company",
     "super_area": "understand"
@@ -2576,8 +2576,8 @@
   {
     "title": "Qwen3.6-27B",
     "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "model-economics",
     "kind": "technique",
     "super_area": "understand"
@@ -2594,8 +2594,8 @@
   {
     "title": "Menlo Ventures State of Generative AI in the Enterprise",
     "url": "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "market-sizing",
     "kind": "report",
     "super_area": "understand"
@@ -2603,8 +2603,8 @@
   {
     "title": "METR AI Productivity Study",
     "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "unit-economics",
     "kind": "paper",
     "super_area": "understand"
@@ -2630,8 +2630,8 @@
   {
     "title": "OckBench",
     "url": "https://arxiv.org/abs/2511.05722",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "model-economics",
     "kind": "paper",
     "super_area": "understand"
@@ -2666,8 +2666,8 @@
   {
     "title": "OpenHands",
     "url": "https://github.com/OpenHands/OpenHands",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "market-competitors",
     "kind": "oss",
     "super_area": "understand"
@@ -2684,8 +2684,8 @@
   {
     "title": "OpenAI Reasoning Guide",
     "url": "https://developers.openai.com/api/docs/guides/reasoning",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "model-economics",
     "kind": "article",
     "super_area": "understand"
@@ -2693,8 +2693,8 @@
   {
     "title": "Reasoning-Token Consumption",
     "url": "https://arxiv.org/abs/2602.13517",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "model-economics",
     "kind": "paper",
     "super_area": "understand"
@@ -2702,8 +2702,8 @@
   {
     "title": "Azure PTU and AWS Bedrock Reserved Capacity",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/provisioned-throughput",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "reliability-sla",
     "kind": "article",
     "super_area": "understand"
@@ -2719,9 +2719,9 @@
   },
   {
     "title": "Tokenomics Foundation Prompt Cache Explainer",
-    "url": "https://www.tokeneconomics.com/cache-explainer/",
-    "verified_on": "2026-10-01",
-    "stale_after": "2026-12-30",
+    "url": "https://www.tokeneconomics.com/projects/cache-explainer/",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "pricing-models",
     "kind": "framework",
     "super_area": "understand"
@@ -2738,8 +2738,8 @@
   {
     "title": "Uber AI Coding Spend Cap",
     "url": "https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/",
-    "verified_on": "2026-09-29",
-    "stale_after": "2026-12-28",
+    "verified_on": "2026-12-14",
+    "stale_after": "2027-03-14",
     "category": "buyer-incentives",
     "kind": "article",
     "super_area": "understand"

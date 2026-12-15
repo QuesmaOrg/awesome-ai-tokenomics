@@ -38,7 +38,7 @@
 - [Cline](https://github.com/cline/cline) - Open-source (Apache-2.0) AI coding agent built on a bring-your-own-API-key cost model. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/cline/cline?style=flat-square&label=)
 - [Factory](https://factory.com/pricing) - Pricing page for Factory's Droids coding agents, sold as subscription tiers with usage-based rate limits. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Gemini CLI to Antigravity CLI Transition](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) - Google Developers Blog post on transitioning from the open-source Gemini CLI to Antigravity CLI. ![tool](https://img.shields.io/badge/tool-blue?style=flat-square)
-- [OpenHands](https://github.com/OpenHands/OpenHands) - MIT-licensed open-source coding-agent platform with a free local mode, a free cloud tier, and an at-cost LLM option. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/OpenHands/OpenHands?style=flat-square&label=)
+- [OpenHands](https://github.com/OpenHands/OpenHands) - MIT-licensed open-source coding-agent platform with a free self-hosted mode and an LLM provider billed at provider rates with no markup. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/OpenHands/OpenHands?style=flat-square&label=)
 
 ## Market Sizing
 
@@ -67,7 +67,7 @@
 ### Tools
 - [Doubleword](https://doubleword.ai) - Provider of asynchronous and batch inference on open models that publishes a cost-per-token table. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [OpenAI Agents API Observability](https://developers.openai.com/api/docs/guides/agents-api/observability) - OpenAI documentation on usage and billing for hosted agent runs in the Agents API. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
-- [Tokenomics Foundation Prompt Cache Explainer](https://www.tokeneconomics.com/cache-explainer/) - Explainer on prompt caching that defines Cache Hit Rate and Cache Cost Efficiency and maps cache economics across access modes. ![tool: CC BY 4.0](https://img.shields.io/badge/tool-CC_BY_4.0-blue?style=flat-square)
+- [Tokenomics Foundation Prompt Cache Explainer](https://www.tokeneconomics.com/projects/cache-explainer/) - Explainer on prompt caching that defines Cache Hit Rate and Cache Cost Efficiency and maps cache economics across access modes. ![tool: CC BY 4.0](https://img.shields.io/badge/tool-CC_BY_4.0-blue?style=flat-square)
 
 ### Research & Benchmarks
 - [AICostBudget AI API Pricing Dataset](https://aicostbudget.com/en/datasets/ai-api-pricing) - Source-linked AI API pricing records with normalized JSON and CSV exports. ![data](https://img.shields.io/badge/data-555?style=flat-square)
