@@ -1107,6 +1107,15 @@
     "super_area": "monitor"
   },
   {
+    "title": "traceroot",
+    "url": "https://github.com/traceroot-ai/traceroot",
+    "verified_on": "2026-12-17",
+    "stale_after": "2027-03-17",
+    "category": "tracing",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
     "title": "Distilling Agent Behavior",
     "url": "https://arxiv.org/abs/2505.17612",
     "verified_on": "2026-12-14",
