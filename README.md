@@ -113,6 +113,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 - [LangSmith Cost Tracking](https://docs.langchain.com/langsmith/cost-tracking) - LangChain documentation on cost tracking in LangSmith, its commercial LLM and agent observability service. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [MLflow Token Usage and Cost Tracking](https://mlflow.org/docs/latest/genai/tracing/token-usage-cost/) - MLflow tracing feature that records input, output and cache tokens and an estimated USD cost for each LLM call and trace, alongside AI Gateway budget policies that alert or reject requests over a spend limit. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square)
 - [Opik](https://github.com/comet-ml/opik) - Open-source (Apache-2.0) LLM observability platform from Comet, with per-span USD cost estimated from token usage. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/comet-ml/opik?style=flat-square&label=)
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform for tracing AI agents that records input, output and cache tokens and a USD cost for each LLM call, calculated from a model price table in the repository or reported by the caller. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/traceroot-ai/traceroot?style=flat-square&label=)
 
 ## Optimize
 
