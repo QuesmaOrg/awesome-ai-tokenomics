@@ -2061,6 +2061,15 @@
     "super_area": "understand"
   },
   {
+    "title": "Claude Code API price data",
+    "url": "https://github.com/moutsea/claude-code-api-price-data",
+    "verified_on": "2026-12-22",
+    "stale_after": "2027-03-22",
+    "category": "pricing-models",
+    "kind": "dataset",
+    "super_area": "understand"
+  },
+  {
     "title": "Aider",
     "url": "https://github.com/Aider-AI/aider",
     "verified_on": "2026-10-19",
