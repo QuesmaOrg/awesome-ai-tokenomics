@@ -166,7 +166,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 - [Claude Code Changelog](https://code.claude.com/docs/en/changelog) - Official Claude Code changelog covering spend controls such as subagent caps, budget limits, and gateway spend limits.
 - [Claude Code Runaway-Loop Guardrails](https://github.com/anthropics/claude-code/releases/tag/v2.1.212) - Claude Code release notes for first-party guardrails against runaway agent loops.
-
+- [MartLLM quote-before-pay](https://martllm.com/docs/mcp) - MCP media API where every paid call is priced first and refused if it could exceed a hard ceiling; per-key limits cap the running total. ![co](https://img.shields.io/badge/co-555?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/AL-Global-Org/martllm?style=flat-square&label=)
 ### Gateways and Proxies
 
 - [agentgateway](https://agentgateway.dev/docs/standalone/latest/documentation/llm/cost-controls/) - Linux Foundation proxy for LLM, MCP and agent traffic that prices each LLM request from a model cost catalog and enforces per-API-key budgets in US dollars or tokens, plus token-counting rate limits per user or team. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square)
