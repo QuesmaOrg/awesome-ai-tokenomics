@@ -181,6 +181,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 - [OpenRouter Provider Selection](https://openrouter.ai/docs/guides/routing/provider-selection) - OpenRouter documentation on routing requests across models and providers by effective price, speed and reliability, with fallback on failures. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Portkey AI Gateway Budget Limits](https://portkey.ai/docs/product/ai-gateway/virtual-keys/budget-limits) - Portkey documentation on routing LLM traffic across providers and enforcing hard USD budget limits on virtual keys. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Standard Compute Budgets and Limits](https://docs.standardcompute.com/budgets-and-limits) - Standard Compute documentation on its hosted LLM router, sold as monthly plans with a fixed compute budget, that by default returns HTTP 402 once the budget is used instead of charging overage (unless Pay as you go is enabled). ![co](https://img.shields.io/badge/co-555?style=flat-square)
+- [TrustedRouter Strict Budget Admission](https://trustedrouter.com/docs/spend-controls?utm_source=awesome-ai-tokenomics) - TrustedRouter documentation on daily, weekly and monthly USD limits per API key, with an opt-in strict mode that counts the estimated cost of in-flight requests against the limits before admitting a new one. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 
 ### Harness Efficiency
 
