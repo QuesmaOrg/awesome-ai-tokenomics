@@ -315,6 +315,15 @@
     "super_area": "govern"
   },
   {
+    "title": "TrustedRouter Strict Budget Admission",
+    "url": "https://trustedrouter.com/docs/spend-controls?utm_source=awesome-ai-tokenomics",
+    "verified_on": "2026-12-25",
+    "stale_after": "2027-03-25",
+    "category": "budgets-caps",
+    "kind": "company",
+    "super_area": "govern"
+  },
+  {
     "title": "Vantage",
     "url": "https://www.vantage.sh/blog/agentic-coding-costs",
     "verified_on": "2026-12-11",
