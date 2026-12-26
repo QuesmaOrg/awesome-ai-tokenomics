@@ -1620,6 +1620,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "Mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "verified_on": "2026-12-26",
+    "stale_after": "2027-03-26",
+    "category": "retrieval-memory",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "MTRouter",
     "url": "https://arxiv.org/abs/2604.23530",
     "verified_on": "2026-12-14",
