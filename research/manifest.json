@@ -189,6 +189,15 @@
     "super_area": "govern"
   },
   {
+    "title": "Kaeso",
+    "url": "https://github.com/logicplanes/kaeso",
+    "verified_on": "2026-12-27",
+    "stale_after": "2027-03-27",
+    "category": "budgets-caps",
+    "kind": "oss",
+    "super_area": "govern"
+  },
+  {
     "title": "Kong AI Gateway",
     "url": "https://developer.konghq.com/ai-gateway/",
     "verified_on": "2026-12-11",
