@@ -4,6 +4,7 @@
 
 > Pricing, measurement, optimization, and governance of tokens used by AI models.
 
+- [tokenomics](https://github.com/z99wE/tokenomics-plugin) - Gamification and token-budget tracking plugin for AI agent CLIs (Hermes, Antigravity, Claude Code): streaks, achievements, cost dashboards.
 Tools, papers, benchmarks, and vendor pages on what AI tokens cost and where they go.
 
 ## Contents
