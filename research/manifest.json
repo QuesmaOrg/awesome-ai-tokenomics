@@ -2815,5 +2815,14 @@
     "category": "pricing-models",
     "kind": "article",
     "super_area": "understand"
+  },
+  {
+    "title": "Alook Claude Code Session Viewer",
+    "url": "https://alook.ai/tools/claude-code-session-viewer",
+    "verified_on": "2026-12-28",
+    "stale_after": "2027-03-28",
+    "category": "dashboards",
+    "kind": "oss",
+    "super_area": "monitor"
   }
 ]
