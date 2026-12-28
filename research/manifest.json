@@ -1935,6 +1935,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "QuoteMem",
+    "url": "https://github.com/QuoteMem/QuoteMem",
+    "verified_on": "2026-12-28",
+    "stale_after": "2027-03-28",
+    "category": "retrieval-memory",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "Supermemory",
     "url": "https://github.com/supermemoryai/supermemory",
     "verified_on": "2026-10-19",
