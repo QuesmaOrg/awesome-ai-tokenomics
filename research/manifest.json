@@ -1782,6 +1782,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "pi-trim",
+    "url": "https://github.com/zhexusun10/pi-trim",
+    "verified_on": "2026-12-28",
+    "stale_after": "2027-03-28",
+    "category": "harness-efficiency",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "Plano",
     "url": "https://github.com/katanemo/plano",
     "verified_on": "2026-10-19",
