@@ -259,6 +259,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 - [TypeSafe Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) - TypeSafe AI blog post on a hosted decision model that answers typed questions with a choice or score and a probability.
 - [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) - Open-source, self-hostable router that sends routine queries to cheap or local models and hard ones to stronger backends. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/vllm-project/semantic-router?style=flat-square&label=)
 - [Weave Router](https://github.com/weave-os/router) - Drop-in proxy that picks a model for every turn of a coding-agent session and weighs the cost of switching, relicensed from Elastic License 2.0 to Apache-2.0 on 2026-09-24; its benchmark results are vendor-reported. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/weave-os/router?style=flat-square&label=)
+- [Weflayr Routing](https://docs.weflayr.com/concepts/routing) - Weflayr documentation on a hosted router that matches each call to the most similar calls of a benchmark replayed on the customer's own traffic, then picks the cheapest model predicted to match the current model's quality; the router fee is 5% of inference spend. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 
 ### Search and Retrieval Boundary
 
