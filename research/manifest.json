@@ -1818,6 +1818,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "Remembrance",
+    "url": "https://remembrance.dev/docs/remembrancer#opt-plugin",
+    "verified_on": "2026-12-29",
+    "stale_after": "2027-03-29",
+    "category": "retrieval-memory",
+    "kind": "company",
+    "super_area": "optimize"
+  },
+  {
     "title": "Repomix",
     "url": "https://github.com/yamadashy/repomix",
     "verified_on": "2026-12-14",
