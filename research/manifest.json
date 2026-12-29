@@ -1782,6 +1782,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "pi-n",
+    "url": "https://github.com/zhexusun10/pi-n",
+    "verified_on": "2026-12-29",
+    "stale_after": "2027-03-29",
+    "category": "harness-efficiency",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "pi-trim",
     "url": "https://github.com/zhexusun10/pi-trim",
     "verified_on": "2026-12-28",
