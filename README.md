@@ -97,6 +97,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 - [Braintrust](https://www.braintrust.dev) - Closed-source eval and observability SaaS whose span metrics normalize cached prompt tokens across providers and expose per-user and per-model spend. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Langfuse](https://langfuse.com) - Open-source platform for tracing, evaluating, and analyzing LLM and agent transcripts, with a prompt-management layer. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square)
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares recorded token counts for corresponding steps across two agent missions. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square)
 
 ### Observability Platforms
 
