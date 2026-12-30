@@ -909,6 +909,15 @@
     "super_area": "monitor"
   },
   {
+    "title": "Caprock",
+    "url": "https://github.com/dspv/caprock",
+    "verified_on": "2026-12-31",
+    "stale_after": "2027-03-31",
+    "category": "dashboards",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
     "title": "ccusage",
     "url": "https://github.com/ccusage/ccusage",
     "verified_on": "2026-10-19",
