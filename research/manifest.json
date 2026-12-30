@@ -2619,6 +2619,15 @@
     "super_area": "understand"
   },
   {
+    "title": "LLMCosting",
+    "url": "https://llmcosting.com/",
+    "verified_on": "2026-12-30",
+    "stale_after": "2027-03-30",
+    "category": "pricing-models",
+    "kind": "company",
+    "super_area": "understand"
+  },
+  {
     "title": "LLMflation",
     "url": "https://a16z.com/llmflation-llm-inference-cost/",
     "verified_on": "2026-12-11",
