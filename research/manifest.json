@@ -1035,6 +1035,15 @@
     "super_area": "monitor"
   },
   {
+    "title": "LangWatch",
+    "url": "https://github.com/langwatch/langwatch",
+    "verified_on": "2026-12-30",
+    "stale_after": "2027-03-30",
+    "category": "tracing",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
     "title": "MLflow Token Usage and Cost Tracking",
     "url": "https://mlflow.org/docs/latest/genai/tracing/token-usage-cost/",
     "verified_on": "2026-12-11",
