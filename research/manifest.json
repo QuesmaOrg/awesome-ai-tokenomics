@@ -1820,8 +1820,8 @@
   {
     "title": "Remembrance",
     "url": "https://remembrance.dev/docs/remembrancer#opt-plugin",
-    "verified_on": "2026-12-29",
-    "stale_after": "2027-03-29",
+    "verified_on": "2026-12-31",
+    "stale_after": "2027-03-31",
     "category": "retrieval-memory",
     "kind": "company",
     "super_area": "optimize"
