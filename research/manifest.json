@@ -162,6 +162,15 @@
     "super_area": "govern"
   },
   {
+    "title": "GoModel",
+    "url": "https://github.com/ENTERPILOT/GoModel",
+    "verified_on": "2026-12-31",
+    "stale_after": "2027-03-31",
+    "category": "budgets-caps",
+    "kind": "oss",
+    "super_area": "govern"
+  },
+  {
     "title": "Governance Decay",
     "url": "https://arxiv.org/abs/2606.22528",
     "verified_on": "2026-12-14",
