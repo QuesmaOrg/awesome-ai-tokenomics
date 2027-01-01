@@ -1037,8 +1037,8 @@
   {
     "title": "LangWatch",
     "url": "https://github.com/langwatch/langwatch",
-    "verified_on": "2026-12-30",
-    "stale_after": "2027-03-30",
+    "verified_on": "2027-01-01",
+    "stale_after": "2027-04-01",
     "category": "tracing",
     "kind": "oss",
     "super_area": "monitor"
