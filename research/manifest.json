@@ -1512,6 +1512,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "Infron Inference Provider Routing",
+    "url": "https://infron.ai/docs/routing-and-gateway/inference-provider-routing",
+    "verified_on": "2027-01-01",
+    "stale_after": "2027-04-01",
+    "category": "routing-model-selection",
+    "kind": "company",
+    "super_area": "optimize"
+  },
+  {
     "title": "Karpathy's LLM Wiki",
     "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
     "verified_on": "2026-12-14",
