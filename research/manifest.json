@@ -1125,6 +1125,15 @@
     "super_area": "monitor"
   },
   {
+    "title": "usage",
+    "url": "https://github.com/aqua5230/usage",
+    "verified_on": "2027-01-01",
+    "stale_after": "2027-04-01",
+    "category": "dashboards",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
     "title": "UsageLoop",
     "url": "https://github.com/benthompsondev/usageloop",
     "verified_on": "2026-12-23",
