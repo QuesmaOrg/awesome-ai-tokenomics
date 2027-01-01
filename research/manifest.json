@@ -1971,6 +1971,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "QuoteMem",
+    "url": "https://github.com/QuoteMem/QuoteMem",
+    "verified_on": "2027-01-01",
+    "stale_after": "2027-04-01",
+    "category": "retrieval-memory",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "Supermemory",
     "url": "https://github.com/supermemoryai/supermemory",
     "verified_on": "2026-10-19",
