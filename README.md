@@ -278,6 +278,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 ### Test-Time Compute
 
+- [AI Effort Settings Explained](https://theseguysknow.io/ai-effort-settings-explained/) - Empirical cost-per-solve test across Low, Medium, High, and Max reasoning effort modes, finding Max cost 12x more per solve for one additional hard puzzle solved.
 - [Stop When Reasoning Converges](https://arxiv.org/abs/2605.17672) - Paper on stopping reasoning once a solution has stabilized, to avoid wasted tokens and latency from overthinking. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)
 - [When More Reasoning Hurts](https://arxiv.org/abs/2604.10739) - Paper on how giving a model more reasoning budget can lower performance and raise cost. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)
 
