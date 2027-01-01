@@ -927,6 +927,15 @@
     "super_area": "monitor"
   },
   {
+    "title": "ccdeck",
+    "url": "https://github.com/BarganConstantin/ccdeck",
+    "verified_on": "2027-01-01",
+    "stale_after": "2027-04-01",
+    "category": "dashboards",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
     "title": "ccusage",
     "url": "https://github.com/ccusage/ccusage",
     "verified_on": "2026-10-19",
