@@ -342,6 +342,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 ### Buyer Incentives
 
+- [AI Agent Pricing Transparency Index](https://aiagentsearch.ai/ai-agent-pricing-transparency-index.html) - Monthly count of how many of a fixed pool of early-stage AI agent companies show a price, a pricing page, or an enterprise price on their public pages. ![data](https://img.shields.io/badge/data-555?style=flat-square)
 - [Claude Subscription Arbitrage](https://zed.dev/blog/anthropic-subscription-changes) - Zed blog post on routing agentic workloads through Pro and Max plans and Anthropic's changes to subscription terms.
 - [Cursor Spend Controls Changelog](https://cursor.com/changelog/05-04-26) - Cursor changelog entry for admin spend controls: budget caps, credit metering, and usage dashboards.
 - [GitHub Copilot Billing Backlash](https://news.ycombinator.com/item?id=47923357) - Discussion thread on reaction to GitHub's move from flat-rate Copilot plans to metered AI Credits.
