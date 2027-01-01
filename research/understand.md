@@ -33,12 +33,12 @@
 ## Market Competitors
 
 ### Tools
-- [Aider](https://github.com/Aider-AI/aider) - Open-source (Apache-2.0) terminal coding agent with per-message dollar-cost tracking and a public polyglot leaderboard. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Aider-AI/aider?style=flat-square&label=)
+- [Aider](https://github.com/Aider-AI/aider) - Open-source terminal coding agent with per-message dollar-cost tracking and a public polyglot leaderboard. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Aider-AI/aider?style=flat-square&label=)
 - [Amp](https://ampcode.com/) - Coding agent spun out of Sourcegraph, with monthly tiers and credits billed at provider API prices. ![tool](https://img.shields.io/badge/tool-blue?style=flat-square)
-- [Cline](https://github.com/cline/cline) - Open-source (Apache-2.0) AI coding agent built on a bring-your-own-API-key cost model. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/cline/cline?style=flat-square&label=)
+- [Cline](https://github.com/cline/cline) - Open-source AI coding agent built on a bring-your-own-API-key cost model. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/cline/cline?style=flat-square&label=)
 - [Factory](https://factory.com/pricing) - Pricing page for Factory's Droids coding agents, sold as subscription tiers with usage-based rate limits. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Gemini CLI to Antigravity CLI Transition](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) - Google Developers Blog post on transitioning from the open-source Gemini CLI to Antigravity CLI. ![tool](https://img.shields.io/badge/tool-blue?style=flat-square)
-- [OpenHands](https://github.com/OpenHands/OpenHands) - MIT-licensed open-source coding-agent platform with a free self-hosted mode and an LLM provider billed at provider rates with no markup. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/OpenHands/OpenHands?style=flat-square&label=)
+- [OpenHands](https://github.com/OpenHands/OpenHands) - Open-source coding-agent platform with a free self-hosted mode and an LLM provider billed at provider rates with no markup. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/OpenHands/OpenHands?style=flat-square&label=)
 
 ## Market Sizing
 
@@ -119,6 +119,7 @@
 
 ### Tools
 - [Big-T Notation](https://www.tokeneconomics.com/projects/big-t-notation/) - Tokenomics Foundation vocabulary that classifies workloads by how token consumption grows with requests, calls per request, and agent depth. ![tool: CC BY 4.0](https://img.shields.io/badge/tool-CC_BY_4.0-blue?style=flat-square)
+- [Paid](https://paid.ai/) - Monetization platform for AI agents that meters agent events, configures pricing and billing, and links each billed action to its AI cost. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 
 ### Research & Benchmarks
 - [Cost-of-Pass](https://arxiv.org/abs/2504.13359) - Paper defining the expected dollar cost of one correct answer as inference cost divided by success rate. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)

@@ -52,8 +52,8 @@
 
 ### Tools
 - [Alumet](https://github.com/alumet-dev/alumet) - Rust measurement framework (EUPL-1.2 or later) that reads hardware energy counters and attributes energy to processes, cgroups, and Kubernetes pods. ![tool: EUPL-1.2-or-later](https://img.shields.io/badge/tool-EUPL--1.2--or--later-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/alumet-dev/alumet?style=flat-square&label=)
-- [claude-carbon](https://github.com/gwittebolle/claude-carbon) - MIT-licensed Claude Code plugin that estimates each session's CO2 locally from token counts and shows it in the status line. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/gwittebolle/claude-carbon?style=flat-square&label=)
-- [CodeCarbon](https://github.com/mlco2/codecarbon) - Open-source (MIT) library for estimating a workload's energy use and CO2e emissions. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/mlco2/codecarbon?style=flat-square&label=)
+- [claude-carbon](https://github.com/gwittebolle/claude-carbon) - Claude Code plugin that estimates each session's CO2 locally from token counts and shows it in the status line. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/gwittebolle/claude-carbon?style=flat-square&label=)
+- [CodeCarbon](https://github.com/mlco2/codecarbon) - Open-source library for estimating a workload's energy use and CO2e emissions. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/mlco2/codecarbon?style=flat-square&label=)
 - [EcoLogits](https://github.com/mlco2/ecologits) - Library that estimates the energy and carbon footprint of calling generative-AI APIs, as a hosted counterpart to CodeCarbon. ![tool: MPL-2.0](https://img.shields.io/badge/tool-MPL--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/mlco2/ecologits?style=flat-square&label=)
 
 ### Research & Benchmarks
