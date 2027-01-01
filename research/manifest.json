@@ -189,6 +189,15 @@
     "super_area": "govern"
   },
   {
+    "title": "Kaeso",
+    "url": "https://github.com/logicplanes/kaeso",
+    "verified_on": "2026-12-27",
+    "stale_after": "2027-03-27",
+    "category": "budgets-caps",
+    "kind": "oss",
+    "super_area": "govern"
+  },
+  {
     "title": "Kong AI Gateway",
     "url": "https://developer.konghq.com/ai-gateway/",
     "verified_on": "2026-12-11",
@@ -310,6 +319,15 @@
     "url": "https://www.truefoundry.com/docs/ai-gateway/budget-limiting",
     "verified_on": "2026-12-14",
     "stale_after": "2027-03-14",
+    "category": "budgets-caps",
+    "kind": "company",
+    "super_area": "govern"
+  },
+  {
+    "title": "TrustedRouter Strict Budget Admission",
+    "url": "https://trustedrouter.com/docs/spend-controls",
+    "verified_on": "2026-12-25",
+    "stale_after": "2027-03-25",
     "category": "budgets-caps",
     "kind": "company",
     "super_area": "govern"
@@ -891,6 +909,15 @@
     "super_area": "monitor"
   },
   {
+    "title": "Caprock",
+    "url": "https://github.com/dspv/caprock",
+    "verified_on": "2026-12-31",
+    "stale_after": "2027-03-31",
+    "category": "dashboards",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
     "title": "ccdeck",
     "url": "https://github.com/BarganConstantin/ccdeck",
     "verified_on": "2027-01-01",
@@ -1111,6 +1138,15 @@
     "url": "https://github.com/xiufengsun/TokenTracker",
     "verified_on": "2026-10-19",
     "stale_after": "2027-01-17",
+    "category": "dashboards",
+    "kind": "oss",
+    "super_area": "monitor"
+  },
+  {
+    "title": "UsageLoop",
+    "url": "https://github.com/benthompsondev/usageloop",
+    "verified_on": "2026-12-23",
+    "stale_after": "2027-03-23",
     "category": "dashboards",
     "kind": "oss",
     "super_area": "monitor"
@@ -1629,6 +1665,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "Mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "verified_on": "2026-12-26",
+    "stale_after": "2027-03-26",
+    "category": "retrieval-memory",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
     "title": "MTRouter",
     "url": "https://arxiv.org/abs/2604.23530",
     "verified_on": "2026-12-14",
@@ -1752,6 +1797,24 @@
     "stale_after": "2027-02-01",
     "category": "multi-agent-overhead",
     "kind": "benchmark",
+    "super_area": "optimize"
+  },
+  {
+    "title": "pi-n",
+    "url": "https://github.com/zhexusun10/pi-n",
+    "verified_on": "2027-01-01",
+    "stale_after": "2027-04-01",
+    "category": "harness-efficiency",
+    "kind": "oss",
+    "super_area": "optimize"
+  },
+  {
+    "title": "pi-trim",
+    "url": "https://github.com/zhexusun10/pi-trim",
+    "verified_on": "2026-12-28",
+    "stale_after": "2027-03-28",
+    "category": "harness-efficiency",
+    "kind": "oss",
     "super_area": "optimize"
   },
   {
