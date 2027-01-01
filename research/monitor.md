@@ -5,7 +5,7 @@
 ### Tools
 - [antiburn](https://github.com/antiburn/antiburn) - Desktop app for macOS, Windows and Linux that reads local session logs from coding agents, flags token-burn causes, and applies and verifies supported configuration fixes. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/antiburn/antiburn?style=flat-square&label=)
 - [Caprock](https://github.com/dspv/caprock) - Desktop app and CLI that read the local session records of Claude Code, Codex, OpenCode and other coding agents and estimate cost at API list prices per project, model, day and pull request. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/dspv/caprock?style=flat-square&label=)
-- [ccdeck](https://github.com/BarganConstantin/ccdeck) - Local dashboard and CLI for tracking Claude Code and Codex session token usage, estimated cost and account quotas, with Markdown usage reports; by default it sends telemetry with a device ID to ccdeck.dev (`AGENTS_DECK_NO_REPORTS=1` turns it off). ![tool: AGPL-3.0](https://img.shields.io/badge/tool-AGPL--3.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/BarganConstantin/ccdeck?style=flat-square&label=)
+- [ccdeck](https://github.com/BarganConstantin/ccdeck) - Local dashboard and CLI for Claude Code and Codex session tokens, estimated cost and account quotas (read with the saved Claude Code and Codex sign-ins), with Markdown usage reports; by default it sends telemetry with a device ID to ccdeck.dev (`AGENTS_DECK_NO_REPORTS=1` turns it off). ![tool: AGPL-3.0](https://img.shields.io/badge/tool-AGPL--3.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/BarganConstantin/ccdeck?style=flat-square&label=)
 - [ccusage](https://github.com/ccusage/ccusage) - CLI that reads local agent logs to report token usage and cost across coding-agent sources, with caching-aware pricing. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/ccusage/ccusage?style=flat-square&label=)
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) - Live terminal dashboard for Claude Code usage with burn-rate analytics, limit detection, and session-expiry forecasts. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Maciek-roboblog/Claude-Code-Usage-Monitor?style=flat-square&label=)
 - [ClaudeBar](https://github.com/tddworks/ClaudeBar) - Menu-bar app for macOS that monitors AI coding quotas across multiple providers. ![tool: Apache-2.0](https://img.shields.io/badge/tool-Apache--2.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/tddworks/ClaudeBar?style=flat-square&label=)
@@ -34,10 +34,6 @@
 ### Tools
 - [Braintrust](https://www.braintrust.dev) - Closed-source eval and observability SaaS whose span metrics normalize cached prompt tokens across providers and expose per-user and per-model spend. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Langfuse](https://langfuse.com) - Open-source platform for tracing, evaluating, and analyzing LLM and agent transcripts, with a prompt-management layer. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square)
-
-## Observability Platforms
-
-### Tools
 - [OpenAI Prompt Cache Diagnostics](https://developers.openai.com/api/docs/guides/prompt-caching/diagnostics) - OpenAI guide to a Responses API feature that returns a machine-readable reason why a prompt prefix was not reused from the cache. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
 
 ## OTel for LLMs

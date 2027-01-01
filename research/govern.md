@@ -56,8 +56,3 @@
 - [Revenium](https://www.revenium.ai/) - Tracks AI agent spend at runtime, attributing every model call and tool call to the team, customer, feature and agent behind it, with per-agent budget guardrails. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Vantage](https://www.vantage.sh/blog/agentic-coding-costs) - FinOps platform that ingests token-level cost data from Anthropic and OpenAI usage APIs, plus Cursor and cloud spend. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 - [Vercel AI Gateway Budgets](https://vercel.com/changelog/budgets-for-api-keys-on-ai-gateway) - Vercel changelog on per-API-key dollar spend caps with daily, weekly, or monthly refresh. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
-
-## Unit Economics
-
-### Tools
-- [Paid](https://paid.ai/) - Monetization platform for AI agents that meters agent events, configures pricing and billing, and links each billed action to its AI cost. ![co](https://img.shields.io/badge/co-555?style=flat-square)

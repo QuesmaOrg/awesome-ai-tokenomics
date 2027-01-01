@@ -119,6 +119,7 @@
 
 ### Tools
 - [Big-T Notation](https://www.tokeneconomics.com/projects/big-t-notation/) - Tokenomics Foundation vocabulary that classifies workloads by how token consumption grows with requests, calls per request, and agent depth. ![tool: CC BY 4.0](https://img.shields.io/badge/tool-CC_BY_4.0-blue?style=flat-square)
+- [Paid](https://paid.ai/) - Monetization platform for AI agents that meters agent events, configures pricing and billing, and links each billed action to its AI cost. ![co](https://img.shields.io/badge/co-555?style=flat-square)
 
 ### Research & Benchmarks
 - [Cost-of-Pass](https://arxiv.org/abs/2504.13359) - Paper defining the expected dollar cost of one correct answer as inference cost divided by success rate. ![paper](https://img.shields.io/badge/paper-555?style=flat-square)
