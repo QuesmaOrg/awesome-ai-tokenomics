@@ -188,6 +188,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 
 ### Harness Efficiency
 
+- [pi-n](https://github.com/zhexusun10/pi-n) - Coding workbench built on Pi that defaults to Code Mode for OpenAI models; the author's rerunnable 12-session benchmark shows total tokens 2.7% above stock Pi in Code Mode and 73.1% below Codex CLI, with most of that gap in cache reads. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/zhexusun10/pi-n?style=flat-square&label=)
 - [pi-trim](https://github.com/zhexusun10/pi-trim) - Extension for the Pi coding harness that removes Pi's documentation index and duplicate tool list from the system prompt and keeps the tool schemas and project instructions. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/zhexusun10/pi-trim?style=flat-square&label=)
 - [SoL-Pi](https://nvlabs.github.io/SoL-Pi/) - NVIDIA Labs extension for the Pi coding harness that packages four token-efficiency mechanisms. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square)
 - [WOZCODE](https://wozcode.com) - Proprietary Claude Code plugin that publishes its own paired-task dataset comparing cost and tokens against stock Claude Code. ![tool: proprietary](https://img.shields.io/badge/tool-proprietary-blue?style=flat-square)
