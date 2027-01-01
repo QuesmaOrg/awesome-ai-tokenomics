@@ -25,7 +25,7 @@
 - [Cloud FinOps Skill](https://github.com/OptimNow/cloud-finops-skills) - Markdown reference library for agents, packaged as a Claude skill and an MCP server, covering billing mechanics for AI, cloud, and SaaS spend. ![tool: CC BY-SA 4.0](https://img.shields.io/badge/tool-CC_BY--SA_4.0-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/OptimNow/cloud-finops-skills?style=flat-square&label=)
 - [FinOps for AI](https://www.finops.org/framework/scope/finops-for-ai/) - FinOps Foundation practitioner framework for governing AI, GPU, and token spend. ![tool](https://img.shields.io/badge/tool-blue?style=flat-square)
 - [Vaudit TokenAudit](https://www.vaudit.com/token-audit) - Vaudit's LLM invoice-reconciliation product, from an independent spend-auditing and recovery platform. ![co](https://img.shields.io/badge/co-555?style=flat-square)
-- [Verovo (formerly AgentMeasure)](https://github.com/roy-tong/Verovo) - Open-source (MIT) toolkit and draft settlement spec that audits AI supplier charges against buyer-side records and traces agent spend back to tasks. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/roy-tong/Verovo?style=flat-square&label=)
+- [Verovo (formerly AgentMeasure)](https://github.com/roy-tong/Verovo) - Open-source toolkit and draft settlement spec that audits AI supplier charges against buyer-side records and traces agent spend back to tasks. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/roy-tong/Verovo?style=flat-square&label=)
 
 ## Budgets Caps
 
@@ -42,7 +42,7 @@
 
 ### Tools
 - [ActPlane](https://github.com/eunomia-bpf/ActPlane) - Policy-enforcement engine, built on eBPF at the OS level, for AI-agent harnesses like Claude Code and Codex. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/eunomia-bpf/ActPlane?style=flat-square&label=)
-- [AEGIS](https://github.com/Justin0504/Aegis) - Open-source (MIT) pre-execution firewall and cryptographic audit layer for AI agents. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Justin0504/Aegis?style=flat-square&label=)
+- [AEGIS](https://github.com/Justin0504/Aegis) - Open-source pre-execution firewall and cryptographic audit layer for AI agents. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Justin0504/Aegis?style=flat-square&label=)
 - [MCPGuard-Dynamic](https://github.com/facebook/mcpguard-dynamic) - Research-grade kernel-level eBPF sandbox for MCP, published under Meta's GitHub organization. ![tool: MIT](https://img.shields.io/badge/tool-MIT-blue?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/facebook/mcpguard-dynamic?style=flat-square&label=)
 
 ## Spend Management
